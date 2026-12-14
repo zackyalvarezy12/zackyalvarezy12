@@ -1,7 +1,8 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003b0f,100:000000&height=240&section=header&text=ZACKY%20ALVAREZY&fontSize=54&fontColor=00ff41&animation=fadeIn&fontAlignY=38&desc=WEB%20DEVELOPER%20%7C%20BACKEND%20%26%20API&descSize=18&descColor=00ff41&descAlignY=60" width="100%" alt="Zacky Alvarezy Header" />
+<img src="https://raw.githubusercontent.com/zackyalvarezy12/zackyalvarezy12/main/header.svg" width="100%" alt="Zacky Alvarezy Header" />
 
+</div>
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=720&lines=whoami;Web+Developer;PHP+%7C+Laravel+%7C+Yii2;Building+REST+APIs;MySQL+%7C+PostgreSQL;ACCESS+GRANTED" alt="Typing SVG" />
