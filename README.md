@@ -34,7 +34,7 @@
   ],
   "education": "D3 Sistem Informasi",
   "university": "Politeknik Negeri Padang",
-  "gpa": 3.61,
+  "gpa": 3.68,
   "location": "West Sumatra, Indonesia",
   "primary_stack": [
     "PHP",
