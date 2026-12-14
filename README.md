@@ -63,68 +63,68 @@
 
 ### Backend Development
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql,postgres,python&theme=dark" alt="php,laravel,mysql,postgres,python" />
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=00ff41" alt="PHP" />
-<img src="https://img.shields.io/badge/Laravel-000000?style=for-the-badge&logo=laravel&logoColor=00ff41" alt="Laravel" />
-<img src="https://img.shields.io/badge/Yii2_Framework-000000?style=for-the-badge&logo=yii&logoColor=00ff41" alt="Yii2 Framework" />
-<img src="https://img.shields.io/badge/REST_API-000000?style=for-the-badge&logo=fastapi&logoColor=00ff41" alt="REST API" />
-<img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=00ff41" alt="MySQL" />
-<img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=00ff41" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Database_Management-000000?style=for-the-badge" alt="Database Management" />
-<img src="https://img.shields.io/badge/Authentication_%26_Authorization-000000?style=for-the-badge" alt="Authentication & Authorization" />
-<img src="https://img.shields.io/badge/RBAC-000000?style=for-the-badge" alt="RBAC" />
-</p>
+<table>
+<tr>
+<td align="center" width="130"><img src="https://api.iconify.design/simple-icons/php.svg?color=%238f93d6" width="56" height="56" alt="PHP" /><br/><sub><b>PHP</b></sub></td>
+<td align="center" width="130"><img src="https://api.iconify.design/simple-icons/laravel.svg?color=%23FF2D20" width="56" height="56" alt="Laravel" /><br/><sub><b>Laravel</b></sub></td>
+<td align="center" width="130"><img src="https://api.iconify.design/simple-icons/yii.svg?color=%2340B3D8" width="56" height="56" alt="Yii2" /><br/><sub><b>Yii2</b></sub></td>
+<td align="center" width="130"><img src="https://api.iconify.design/lucide/code-xml.svg?color=%2300ff41" width="56" height="56" alt="REST API" /><br/><sub><b>REST API</b></sub></td>
+<td align="center" width="130"><img src="https://api.iconify.design/simple-icons/mysql.svg?color=%235ea0cc" width="56" height="56" alt="MySQL" /><br/><sub><b>MySQL</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="130"><img src="https://api.iconify.design/simple-icons/postgresql.svg?color=%236f9fd8" width="56" height="56" alt="PostgreSQL" /><br/><sub><b>PostgreSQL</b></sub></td>
+<td align="center" width="130"><img src="https://api.iconify.design/lucide/database.svg?color=%2300ff41" width="56" height="56" alt="Database Management" /><br/><sub><b>Database Management</b></sub></td>
+<td align="center" width="130"><img src="https://api.iconify.design/lucide/lock.svg?color=%2300ff41" width="56" height="56" alt="Authentication &amp; Authorization" /><br/><sub><b>Authentication &amp; Authorization</b></sub></td>
+<td align="center" width="130"><img src="https://api.iconify.design/lucide/users.svg?color=%2300ff41" width="56" height="56" alt="RBAC" /><br/><sub><b>RBAC</b></sub></td>
+</tr>
+</table>
 
 ### Frontend Development
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,tailwind,alpinejs&theme=dark" alt="html,css,js,tailwind,alpinejs" />
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=00ff41" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=00ff41" alt="CSS3" />
-<img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=00ff41" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=00ff41" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Alpine.js-000000?style=for-the-badge&logo=alpinedotjs&logoColor=00ff41" alt="Alpine.js" />
-<img src="https://img.shields.io/badge/AJAX-000000?style=for-the-badge&logo=javascript&logoColor=00ff41" alt="AJAX" />
-<img src="https://img.shields.io/badge/Responsive_Web_Design-000000?style=for-the-badge" alt="Responsive Web Design" />
-</p>
+<table>
+<tr>
+<td align="center" width="130"><img src="https://api.iconify.design/simple-icons/html5.svg?color=%23E34F26" width="56" height="56" alt="HTML5" /><br/><sub><b>HTML5</b></sub></td>
+<td align="center" width="130"><img src="https://api.iconify.design/simple-icons/css.svg?color=%239b6bd3" width="56" height="56" alt="CSS3" /><br/><sub><b>CSS3</b></sub></td>
+<td align="center" width="130"><img src="https://api.iconify.design/simple-icons/javascript.svg?color=%23F7DF1E" width="56" height="56" alt="JavaScript" /><br/><sub><b>JavaScript</b></sub></td>
+<td align="center" width="130"><img src="https://api.iconify.design/simple-icons/tailwindcss.svg?color=%2306B6D4" width="56" height="56" alt="Tailwind CSS" /><br/><sub><b>Tailwind CSS</b></sub></td>
+<td align="center" width="130"><img src="https://api.iconify.design/simple-icons/alpinedotjs.svg?color=%238BC0D0" width="56" height="56" alt="Alpine.js" /><br/><sub><b>Alpine.js</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="130"><img src="https://api.iconify.design/lucide/refresh-cw.svg?color=%2300ff41" width="56" height="56" alt="AJAX" /><br/><sub><b>AJAX</b></sub></td>
+<td align="center" width="130"><img src="https://api.iconify.design/lucide/monitor-smartphone.svg?color=%2300ff41" width="56" height="56" alt="Responsive Web Design" /><br/><sub><b>Responsive Web Design</b></sub></td>
+</tr>
+</table>
 
 ### Tools & Development
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,npm&theme=dark" alt="git,github,docker,vscode,npm" />
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=00ff41" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00ff41" alt="GitHub" />
-<img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=00ff41" alt="Docker" />
-<img src="https://img.shields.io/badge/VS_Code-000000?style=for-the-badge" alt="VS Code" />
-<img src="https://img.shields.io/badge/Composer-000000?style=for-the-badge&logo=composer&logoColor=00ff41" alt="Composer" />
-<img src="https://img.shields.io/badge/NPM-000000?style=for-the-badge&logo=npm&logoColor=00ff41" alt="NPM" />
-<img src="https://img.shields.io/badge/API_Testing_%26_Debugging-000000?style=for-the-badge&logo=postman&logoColor=00ff41" alt="API Testing & Debugging" />
-</p>
+<table>
+<tr>
+<td align="center" width="130"><img src="https://api.iconify.design/simple-icons/git.svg?color=%23F05032" width="56" height="56" alt="Git" /><br/><sub><b>Git</b></sub></td>
+<td align="center" width="130"><img src="https://api.iconify.design/simple-icons/github.svg?color=%238b949e" width="56" height="56" alt="GitHub" /><br/><sub><b>GitHub</b></sub></td>
+<td align="center" width="130"><img src="https://api.iconify.design/devicon/docker.svg" width="56" height="56" alt="Docker" /><br/><sub><b>Docker</b></sub></td>
+<td align="center" width="130"><img src="https://api.iconify.design/devicon/vscode.svg" width="56" height="56" alt="VS Code" /><br/><sub><b>VS Code</b></sub></td>
+<td align="center" width="130"><img src="https://api.iconify.design/simple-icons/composer.svg?color=%23c9925e" width="56" height="56" alt="Composer" /><br/><sub><b>Composer</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="130"><img src="https://api.iconify.design/devicon/npm.svg" width="56" height="56" alt="NPM" /><br/><sub><b>NPM</b></sub></td>
+<td align="center" width="130"><img src="https://api.iconify.design/lucide/search-code.svg?color=%2300ff41" width="56" height="56" alt="API Testing &amp; Debugging" /><br/><sub><b>API Testing &amp; Debugging</b></sub></td>
+</tr>
+</table>
 
 ### Quality Assurance & Automation
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,selenium&theme=dark" alt="python,selenium" />
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00ff41" alt="Python" />
-<img src="https://img.shields.io/badge/Selenium_WebDriver-000000?style=for-the-badge&logo=selenium&logoColor=00ff41" alt="Selenium WebDriver" />
-<img src="https://img.shields.io/badge/Pytest-000000?style=for-the-badge&logo=pytest&logoColor=00ff41" alt="Pytest" />
-<img src="https://img.shields.io/badge/Automated_Testing-000000?style=for-the-badge" alt="Automated Testing" />
-<img src="https://img.shields.io/badge/Functional_Testing-000000?style=for-the-badge" alt="Functional Testing" />
-<img src="https://img.shields.io/badge/Bug_Reporting-000000?style=for-the-badge" alt="Bug Reporting" />
-</p>
+<table>
+<tr>
+<td align="center" width="130"><img src="https://api.iconify.design/simple-icons/python.svg?color=%23FFD343" width="56" height="56" alt="Python" /><br/><sub><b>Python</b></sub></td>
+<td align="center" width="130"><img src="https://api.iconify.design/simple-icons/selenium.svg?color=%2343B02A" width="56" height="56" alt="Selenium WebDriver" /><br/><sub><b>Selenium WebDriver</b></sub></td>
+<td align="center" width="130"><img src="https://api.iconify.design/simple-icons/pytest.svg?color=%2335b0e8" width="56" height="56" alt="Pytest" /><br/><sub><b>Pytest</b></sub></td>
+<td align="center" width="130"><img src="https://api.iconify.design/lucide/circle-play.svg?color=%2300ff41" width="56" height="56" alt="Automated Testing" /><br/><sub><b>Automated Testing</b></sub></td>
+<td align="center" width="130"><img src="https://api.iconify.design/lucide/clipboard-check.svg?color=%2300ff41" width="56" height="56" alt="Functional Testing" /><br/><sub><b>Functional Testing</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="130"><img src="https://api.iconify.design/lucide/bug.svg?color=%2300ff41" width="56" height="56" alt="Bug Reporting" /><br/><sub><b>Bug Reporting</b></sub></td>
+</tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:00ff41,100:000000&height=2" width="100%" />
 
