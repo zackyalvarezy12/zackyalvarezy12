@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img src="https://raw.githubusercontent.com/zackyalvarezy12/zackyalvarezy12/main/header.svg" width="100%" alt="Zacky Alvarezy Header" />
 
@@ -64,78 +64,67 @@
 ### Backend Development
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql,postgres,python&theme=dark" />
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql,postgres,python&theme=dark" alt="php,laravel,mysql,postgres,python" />
 </p>
 
 <p>
-<img src="https://img.shields.io/badge/REST_API-000000?style=for-the-badge&logo=fastapi&logoColor=00ff41" />
-<img src="https://img.shields.io/badge/Yii2_Framework-000000?style=for-the-badge&logo=yii&logoColor=00ff41" />
+<img src="https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=00ff41" alt="PHP" />
+<img src="https://img.shields.io/badge/Laravel-000000?style=for-the-badge&logo=laravel&logoColor=00ff41" alt="Laravel" />
+<img src="https://img.shields.io/badge/Yii2_Framework-000000?style=for-the-badge&logo=yii&logoColor=00ff41" alt="Yii2 Framework" />
+<img src="https://img.shields.io/badge/REST_API-000000?style=for-the-badge&logo=fastapi&logoColor=00ff41" alt="REST API" />
+<img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=00ff41" alt="MySQL" />
+<img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=00ff41" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Database_Management-000000?style=for-the-badge" alt="Database Management" />
+<img src="https://img.shields.io/badge/Authentication_%26_Authorization-000000?style=for-the-badge" alt="Authentication & Authorization" />
+<img src="https://img.shields.io/badge/RBAC-000000?style=for-the-badge" alt="RBAC" />
 </p>
-
-- PHP
-- Laravel
-- Yii2 Framework
-- REST API Development
-- MySQL
-- PostgreSQL
-- Database Management
-- Authentication & Authorization
-- Role-Based Access Control (RBAC)
 
 ### Frontend Development
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,tailwind&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,tailwind,alpinejs&theme=dark" alt="html,css,js,tailwind,alpinejs" />
 </p>
 
 <p>
-<img src="https://img.shields.io/badge/AJAX-000000?style=for-the-badge&logo=javascript&logoColor=00ff41" />
-<img src="https://img.shields.io/badge/Alpine.js-000000?style=for-the-badge&logo=alpinedotjs&logoColor=00ff41" />
+<img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=00ff41" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=00ff41" alt="CSS3" />
+<img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=00ff41" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=00ff41" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Alpine.js-000000?style=for-the-badge&logo=alpinedotjs&logoColor=00ff41" alt="Alpine.js" />
+<img src="https://img.shields.io/badge/AJAX-000000?style=for-the-badge&logo=javascript&logoColor=00ff41" alt="AJAX" />
+<img src="https://img.shields.io/badge/Responsive_Web_Design-000000?style=for-the-badge" alt="Responsive Web Design" />
 </p>
-
-- HTML5
-- CSS3
-- JavaScript
-- Tailwind CSS
-- Alpine.js
-- AJAX
-- Responsive Web Design
 
 ### Tools & Development
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,npm&theme=dark" alt="git,github,docker,vscode,npm" />
 </p>
 
 <p>
-<img src="https://img.shields.io/badge/Composer-000000?style=for-the-badge&logo=composer&logoColor=00ff41" />
-<img src="https://img.shields.io/badge/NPM-000000?style=for-the-badge&logo=npm&logoColor=00ff41" />
+<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=00ff41" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00ff41" alt="GitHub" />
+<img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=00ff41" alt="Docker" />
+<img src="https://img.shields.io/badge/VS_Code-000000?style=for-the-badge" alt="VS Code" />
+<img src="https://img.shields.io/badge/Composer-000000?style=for-the-badge&logo=composer&logoColor=00ff41" alt="Composer" />
+<img src="https://img.shields.io/badge/NPM-000000?style=for-the-badge&logo=npm&logoColor=00ff41" alt="NPM" />
+<img src="https://img.shields.io/badge/API_Testing_%26_Debugging-000000?style=for-the-badge&logo=postman&logoColor=00ff41" alt="API Testing & Debugging" />
 </p>
-
-- Git & GitHub
-- Docker
-- Visual Studio Code
-- Composer
-- NPM
-- API Testing & Debugging
 
 ### Quality Assurance & Automation
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,selenium&theme=dark" alt="python,selenium" />
 </p>
 
 <p>
-<img src="https://img.shields.io/badge/Selenium-000000?style=for-the-badge&logo=selenium&logoColor=00ff41" />
-<img src="https://img.shields.io/badge/Pytest-000000?style=for-the-badge&logo=pytest&logoColor=00ff41" />
+<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00ff41" alt="Python" />
+<img src="https://img.shields.io/badge/Selenium_WebDriver-000000?style=for-the-badge&logo=selenium&logoColor=00ff41" alt="Selenium WebDriver" />
+<img src="https://img.shields.io/badge/Pytest-000000?style=for-the-badge&logo=pytest&logoColor=00ff41" alt="Pytest" />
+<img src="https://img.shields.io/badge/Automated_Testing-000000?style=for-the-badge" alt="Automated Testing" />
+<img src="https://img.shields.io/badge/Functional_Testing-000000?style=for-the-badge" alt="Functional Testing" />
+<img src="https://img.shields.io/badge/Bug_Reporting-000000?style=for-the-badge" alt="Bug Reporting" />
 </p>
-
-- Python
-- Selenium WebDriver
-- Pytest
-- Automated Testing
-- Functional Testing
-- Bug Reporting
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:00ff41,100:000000&height=2" width="100%" />
 
@@ -230,7 +219,7 @@ Backend & API Focus
 
 Full-Stack Developer Intern  Diskominfo Kabupaten Tanah Datar
 
-IT Technician Assistant     Politeknik Negeri Padang
+IT Technician Assistant      Politeknik Negeri Padang
                              PSDKU Tanah Datar
 
 Head of Information &        Campus Organization
