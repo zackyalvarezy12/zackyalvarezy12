@@ -2,22 +2,15 @@
 
 <img src="https://raw.githubusercontent.com/zackyalvarezy12/zackyalvarezy12/main/header.svg" width="100%" alt="Zacky Alvarezy Header" />
 
-</div>
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=720&lines=whoami;Web+Developer;PHP+%7C+Laravel+%7C+Yii2;Building+REST+APIs;MySQL+%7C+PostgreSQL;ACCESS+GRANTED" alt="Typing SVG" />
 
 <br/><br/>
 
-<a href="https://zackytech.42web.io/">
-<img src="https://img.shields.io/badge/PORTFOLIO-ZACKYTECH-00ff41?style=for-the-badge&logo=googlechrome&logoColor=00ff41&labelColor=000000" />
-</a>
-<a href="https://www.linkedin.com/in/zacky-alvarezy-1a4302392">
-<img src="https://img.shields.io/badge/LINKEDIN-ZACKY_ALVAREZY-00ff41?style=for-the-badge&logo=linkedin&logoColor=00ff41&labelColor=000000" />
-</a>
-<a href="mailto:zackyanakapak@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-CONTACT_ME-00ff41?style=for-the-badge&logo=gmail&logoColor=00ff41&labelColor=000000" />
-</a>
+<a href="https://zackytech.42web.io/"><img src="https://img.shields.io/badge/PORTFOLIO-ZACKYTECH-00ff41?style=for-the-badge&logo=googlechrome&logoColor=00ff41&labelColor=000000" /></a>
+<a href="https://www.linkedin.com/in/zacky-alvarezy-1a4302392"><img src="https://img.shields.io/badge/LINKEDIN-ZACKY_ALVAREZY-00ff41?style=for-the-badge&logo=linkedin&logoColor=00ff41&labelColor=000000" /></a>
+<a href="mailto:zackyanakapak@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT_ME-00ff41?style=for-the-badge&logo=gmail&logoColor=00ff41&labelColor=000000" /></a>
 
 <br/><br/>
 
@@ -30,18 +23,16 @@
 
 ## `[01]` > WHOAMI
 
-```bash
-root@zacky:~# cat /etc/profile.json
-
+```json
 {
   "name": "Zacky Alvarezy",
   "role": "Web Developer",
-  "specialization": [
+  "focus": [
     "Backend Development",
     "REST API Development",
     "Full-Stack Web Development"
   ],
-  "education": "D3 Information Systems",
+  "education": "D3 Sistem Informasi",
   "university": "Politeknik Negeri Padang",
   "gpa": 3.61,
   "location": "West Sumatra, Indonesia",
@@ -56,25 +47,15 @@ root@zacky:~# cat /etc/profile.json
     "PostgreSQL",
     "REST API"
   ],
-  "tools": [
-    "Git",
-    "GitHub",
-    "Docker",
-    "VS Code"
-  ],
   "interests": [
     "Backend Engineering",
-    "API Development",
     "Database Management",
     "Software Testing"
-  ],
-  "status": "Working as a Web Developer"
+  ]
 }
-
-root@zacky:~# _
 ```
 
-> Lulusan D3 Sistem Informasi Politeknik Negeri Padang dengan IPK 3,61 yang berfokus pada pengembangan aplikasi web. Memiliki pengalaman menggunakan PHP dan Laravel untuk membangun sistem informasi serta mengembangkan fitur aplikasi. Memahami pengelolaan database, integrasi API, autentikasi, dan manajemen hak akses pengguna. Saat ini berfokus pada Backend Development dan REST API serta terus mengembangkan kemampuan di bidang software engineering.
+> Lulusan D3 Sistem Informasi Politeknik Negeri Padang dengan IPK 3,61. Memiliki pengalaman dalam pengembangan aplikasi web menggunakan PHP dan Laravel serta pengelolaan database dan pengembangan fitur sistem informasi. Saat ini bekerja sebagai Web Developer dengan fokus pada Backend Development dan API. Terus mengembangkan kemampuan dalam membangun aplikasi yang terstruktur, aman, dan mudah dipelihara.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:00ff41,100:000000&height=2" width="100%" />
 
@@ -82,8 +63,13 @@ root@zacky:~# _
 
 ### Backend Development
 
-<p>
+<p align="left">
 <img src="https://skillicons.dev/icons?i=php,laravel,mysql,postgres,python&theme=dark" />
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/REST_API-000000?style=for-the-badge&logo=fastapi&logoColor=00ff41" />
+<img src="https://img.shields.io/badge/Yii2_Framework-000000?style=for-the-badge&logo=yii&logoColor=00ff41" />
 </p>
 
 - PHP
@@ -98,8 +84,13 @@ root@zacky:~# _
 
 ### Frontend Development
 
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,tailwind&theme=dark" />
+</p>
+
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,js,alpinejs&theme=dark" />
+<img src="https://img.shields.io/badge/AJAX-000000?style=for-the-badge&logo=javascript&logoColor=00ff41" />
+<img src="https://img.shields.io/badge/Alpine.js-000000?style=for-the-badge&logo=alpinedotjs&logoColor=00ff41" />
 </p>
 
 - HTML5
@@ -112,8 +103,13 @@ root@zacky:~# _
 
 ### Tools & Development
 
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode&theme=dark" />
+</p>
+
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,composer,npm&theme=dark" />
+<img src="https://img.shields.io/badge/Composer-000000?style=for-the-badge&logo=composer&logoColor=00ff41" />
+<img src="https://img.shields.io/badge/NPM-000000?style=for-the-badge&logo=npm&logoColor=00ff41" />
 </p>
 
 - Git & GitHub
@@ -125,8 +121,13 @@ root@zacky:~# _
 
 ### Quality Assurance & Automation
 
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python&theme=dark" />
+</p>
+
 <p>
-<img src="https://skillicons.dev/icons?i=python,selenium&theme=dark" />
+<img src="https://img.shields.io/badge/Selenium-000000?style=for-the-badge&logo=selenium&logoColor=00ff41" />
+<img src="https://img.shields.io/badge/Pytest-000000?style=for-the-badge&logo=pytest&logoColor=00ff41" />
 </p>
 
 - Python
@@ -152,12 +153,10 @@ Sistem pengelolaan pengaduan masyarakat untuk Pemerintah Kabupaten Tanah Datar y
 
 - AES-256 Data Encryption
 - Hashids URL Obfuscation
-- Role-Based Access Control (RBAC)
+- Role-Based Access Control
 - Complaint Chat System
 - Email OTP Verification
 - Multi-role User Management
-
-**Technology Stack**
 
 `Laravel` `PHP` `MySQL`
 
@@ -177,8 +176,6 @@ Sistem informasi dokumentasi dan publikasi produk hukum Kabupaten Tanah Datar.
 - Activity Logging
 - Document Management
 
-**Technology Stack**
-
 `Laravel` `MySQL` `JavaScript` `PDF.js`
 
 </td>
@@ -196,8 +193,6 @@ Sistem publikasi dan pencarian dokumen hukum untuk DPRD Kabupaten Tanah Datar.
 - PDF Preview
 - Activity Tracking
 - Document Management
-
-**Technology Stack**
 
 `Laravel` `MySQL` `JavaScript`
 
@@ -217,8 +212,6 @@ Proyek pembelajaran pengujian aplikasi web secara otomatis.
 - Functional Testing
 - Bug Reporting
 
-**Technology Stack**
-
 `Python` `Selenium` `Pytest`
 
 </td>
@@ -229,21 +222,19 @@ Proyek pembelajaran pengujian aplikasi web secara otomatis.
 
 ## `[04]` > EXPERIENCE LOG
 
-```log
-PERIOD              ROLE                         ORGANIZATION
---------------------------------------------------------------------------------
-2026 - PRESENT      Web Developer                Software Development
-                    Backend & API Focus
+```text
+ROLE                         ORGANIZATION
+------------------------------------------------------------
+Web Developer                Software Development
+Backend & API Focus
 
-FEB 2026 - JUL 2026 Full-Stack Developer Intern  Diskominfo Kabupaten Tanah Datar
+Full-Stack Developer Intern  Diskominfo Kabupaten Tanah Datar
 
-JAN 2024 - FEB 2026 IT Technician Assistant      Politeknik Negeri Padang
-                                                  / PSDKU Tanah Datar
+IT Technician Assistant     Politeknik Negeri Padang
+                             PSDKU Tanah Datar
 
-AUG 2024 - MAR 2025 Head of Information &        Campus Organization
-                    Communication Division
-
-NOV 2025            Organization Committee       Student Creativity & Sports Event
+Head of Information &        Campus Organization
+Communication Division
 ```
 
 ### Professional Experience Highlights
@@ -284,7 +275,7 @@ root@zacky:~# _
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zackyalvarezy12&layout=compact&theme=dark&bg_color=000000&title_color=00ff41&text_color=ffffff&hide_border=true" width="49%" />
 
-<br/>
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com/?user=zackyalvarezy12&theme=dark&background=000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&currStreakNum=00FF41&sideLabels=00FF41&sideNums=00FF41&dates=00AA2B&hide_border=true" width="80%" />
 
@@ -316,6 +307,6 @@ root@zacky:~# ./connect --open-for
 
 **Thanks for visiting my GitHub Profile!**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003b0f,100:000000&height=100&section=footer" width="100%" />
+<img src="https://raw.githubusercontent.com/zackyalvarezy12/zackyalvarezy12/main/header.svg" width="100%" alt="Zacky Alvarezy" />
 
 </div>
