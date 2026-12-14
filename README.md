@@ -55,7 +55,7 @@
 }
 ```
 
-> Lulusan D3 Sistem Informasi Politeknik Negeri Padang dengan IPK 3,61. Memiliki pengalaman dalam pengembangan aplikasi web menggunakan PHP dan Laravel serta pengelolaan database dan pengembangan fitur sistem informasi. Saat ini bekerja sebagai Web Developer dengan fokus pada Backend Development dan API. Terus mengembangkan kemampuan dalam membangun aplikasi yang terstruktur, aman, dan mudah dipelihara.
+> Lulusan D3 Sistem Informasi Politeknik Negeri Padang dengan IPK 3,68. Memiliki pengalaman dalam pengembangan aplikasi web menggunakan PHP dan Laravel serta pengelolaan database dan pengembangan fitur sistem informasi. Saat ini bekerja sebagai Web Developer dengan fokus pada Backend Development dan API. Terus mengembangkan kemampuan dalam membangun aplikasi yang terstruktur, aman, dan mudah dipelihara.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:00ff41,100:000000&height=2" width="100%" />
 
