@@ -11,6 +11,7 @@
 <a href="https://zackytech.42web.io/"><img src="https://img.shields.io/badge/PORTFOLIO-ZACKYTECH-00ff41?style=for-the-badge&logo=googlechrome&logoColor=00ff41&labelColor=000000" /></a>
 <a href="https://www.linkedin.com/in/zacky-alvarezy-1a4302392"><img src="https://img.shields.io/badge/LINKEDIN-ZACKY_ALVAREZY-00ff41?style=for-the-badge&logo=linkedin&logoColor=00ff41&labelColor=000000" /></a>
 <a href="mailto:zackyanakapak@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT_ME-00ff41?style=for-the-badge&logo=gmail&logoColor=00ff41&labelColor=000000" /></a>
+<a href="https://saweria.co/BapakWakanda"><img src="https://img.shields.io/badge/SAWERIA-SUPPORT_ME-00ff41?style=for-the-badge&logo=buymeacoffee&logoColor=00ff41&labelColor=000000" /></a>
 
 <br/><br/>
 
@@ -290,6 +291,22 @@ root@zacky:~# ./connect --open-for
 
 <a href="https://zackytech.42web.io/">
 <img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-00ff41?style=for-the-badge&logo=googlechrome&logoColor=black&labelColor=000000" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:00ff41,100:000000&height=2" width="60%" />
+
+### `[08]` > SUPPORT THE DEVELOPER
+
+```bash
+root@zacky:~# ./support --donate
+
+[+] Suka dengan project saya? Traktir kopi lewat Saweria!
+```
+
+<a href="https://saweria.co/BapakWakanda">
+<img src="https://img.shields.io/badge/SUPPORT_VIA_SAWERIA-00ff41?style=for-the-badge&logo=buymeacoffee&logoColor=black&labelColor=000000" />
 </a>
 
 <br/><br/>
